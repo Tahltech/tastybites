@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Fruit Salad",
+    "category": "Desserts",
+    "price": 9226,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Jollof Rice",
+    "category": "Main Course",
+    "price": 4245,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Grilled Chicken",
+    "category": "Main Course",
+    "price": 2763,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Pudding",
+    "category": "Desserts",
+    "price": 2143,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Orange Juice",
+    "category": "Drinks",
+    "price": 7036,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Garlic Bread",
+    "category": "Appetizers",
+    "price": 9613,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Milkshake",
+    "category": "Drinks",
+    "price": 5094,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Fried Rice",
+    "category": "Main Course",
+    "price": 9288,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Water",
+    "category": "Drinks",
+    "price": 9092,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Milkshake",
+    "category": "Drinks",
+    "price": 2039,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Margherita Pizza",
+    "category": "Main Course",
+    "price": 1465,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Fruit Salad",
+    "category": "Desserts",
+    "price": 1824,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Bruschetta",
+    "category": "Appetizers",
+    "price": 8437,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Pudding",
+    "category": "Desserts",
+    "price": 8624,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Bruschetta",
+    "category": "Appetizers",
+    "price": 3991,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Smoothie",
+    "category": "Drinks",
+    "price": 5104,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Coca-Cola",
+    "category": "Drinks",
+    "price": 3843,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Spaghetti Bolognese",
+    "category": "Main Course",
+    "price": 7050,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Chicken Wings",
+    "category": "Appetizers",
+    "price": 5237,
+    "image": "images/default.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Margherita Pizza",
+    "category": "Main Course",
+    "price": 9884,
+    "image": "images/default.jpg"
+  }
+]

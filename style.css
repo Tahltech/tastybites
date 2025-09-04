@@ -1,0 +1,282 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Raleway";
+    src: url("./fonts/Raleway-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "EBGaramond";
+    src: url("./fonts/EBGaramond-VariableFont_wght.ttf");
+}
+
+:root {
+    --Orange: hsl(29, 96.10%, 59.40%);
+    --lightOrange: hsl(30, 100%, 87%);
+    --DarkOrange: hsl(24, 92.70%, 56.90%);
+
+    --White: hsl(0, 0%, 100%);
+    --Gray: hsl(0, 0.00%, 6.30%);
+    --textbase: 16px;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "EBGaramond", serif;
+    font-weight: 800;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-size: var(--textbase);
+    font-weight: 400;
+}
+
+header {
+    width: 100%;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+header>#logo {
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--Gray);
+}
+
+header>#logo span {
+    color: var(--DarkOrange);
+
+}
+
+header>nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+header>nav>a {
+    text-decoration: none;
+    color: var(--Gray);
+    font-weight: 500;
+    transition: all 350ms ease-in-out;
+
+}
+
+header>nav>a:hover {
+    color: var(--DarkOrange);
+
+}
+
+header>#menu {
+    padding: 0.8rem 1rem;
+    background-color: var(--DarkOrange);
+    color: var(--White);
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 350ms ease-in-out;
+}
+
+header>#menu:hover {
+    background-color: var(--Orange);
+}
+
+main>#banner {
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+main>#banner>.banner-info {
+    padding: 1rem;
+    text-align: center;
+}
+
+main>#banner>.banner-info>h1 {
+    font-size: 32px;
+    margin-bottom: 1rem;
+
+
+}
+
+main>#banner>.banner-info>.link-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+main>#banner>.banner-info>.link-group>a {
+    background-color: var(--DarkOrange);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: var(--White);
+    border-radius: 8px;
+
+}
+
+
+main>#banner>img {
+    width: 400px;
+}
+
+main>#reason {
+    padding: 2rem;
+    text-align: center;
+
+}
+
+main>#reason>h2 {
+    margin-bottom: 1.5rem;
+    font-size: 28px;
+
+}
+
+main>#reason>#features {
+    display: flex;
+    flex-direction: column;
+}
+
+main>#reason>#features>.feature-card {
+    border: 1px solid var(--Gray)
+}
+
+#features {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.features-card {
+    padding: 2rem;
+    border: 1px solid var(--Gray);
+    border-radius: 10px;
+    background-color: var(--lightOrange);
+}
+
+.features-card>img {
+    width: 40px;
+    margin-bottom: 20px;
+}
+
+.features-card h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: var(--Gray);
+    width: 100%;
+    padding: 2rem;
+}
+
+.footer-logo {
+    font-size: 35px;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--White);
+}
+
+.footer-logo>span {
+    color: var(--DarkOrange);
+}
+
+#footer-links {
+    text-align: center;
+}
+
+.footer-link {
+    margin-bottom: 10px;
+}
+
+.footer-link>nav {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.footer-link>nav>a {
+    color: var(--White);
+    text-decoration: none;
+    transition: color 350ms ease-in-out;
+}
+
+.footer-link>nav>a:hover {
+    color: var(--DarkOrange);
+}
+
+#copyright-info {
+    width: 100%;
+    text-align: center;
+    color: var(--White);
+    margin-top: 30px;
+}
+
+@media screen and (min-width:800px) {
+
+    header,
+    main > #banner {
+        flex-direction: row;
+        max-width: 80%;
+        margin: 0 auto;
+        justify-content: space-between;
+
+    }
+
+    main>#banner>#banner-info {
+        text-align: start;
+    }
+
+    main>#banner>#banner-info>.link-group {
+        justify-content: start;
+
+    }
+
+    main>#banner>#banner-image {
+        width: 400px;
+    }
+
+    #reason {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    main>#reason>#features {
+
+       
+        flex-direction: row;
+        justify-content: start;
+        column-gap: 20px;
+    }
+
+    .feature-card {
+        width: 33.33%;
+    }
+
+
+
+}

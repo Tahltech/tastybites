@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+   
+    <main id="menu-content">
+        <h1>Menu</h1>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search items..." />
+            <div id="categoryFilterContainer">
+                <label for="categoryFilter">Category Filter</label>
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Main Course">Main Course</option>
+                    <option value="Desserts">Desserts</option>
+                    <option value="Drinks">Drinks</option>
+                    <option value="Appetizers">Appetizers</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="menu-area" class="menu-list">
+            
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
